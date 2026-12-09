@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传媒在线播放视频_高清流畅在线观看_传媒视频平台</title>
+<meta name="description" content="澜视传媒提供传媒在线播放视频服务，支持高清流畅在线观看、多端同步与精选片库，涵盖纪录片、资讯与影像专题内容。">
+<meta name="keywords" content="传媒在线播放视频,高清在线观看,传媒视频平台,在线播放,纪录片">
+<meta name="theme-color" content="#1f3a93">
+<link rel="canonical" href="https://www.lanshi-media.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "澜视传媒",
+  "alternateName": "澜视传媒在线播放视频",
+  "url": "https://www.lanshi-media.example/",
+  "description": "澜视传媒提供传媒在线播放视频服务，涵盖纪录片、影像专题与资讯内容的高清在线观看。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "澜视传媒",
+    "url": "https://www.lanshi-media.example/",
+    "logo": "https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f3a93;
+    --brand-2:#2d5bd6;
+    --brand-soft:#e8eefc;
+    --accent:#eeb43a;
+    --ink:#18202e;
+    --ink-2:#3d4757;
+    --muted:#6a7484;
+    --line:#dde3ee;
+    --bg:#f6f8fd;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(31,58,147,.10);
+    --shadow-lg:0 18px 46px rgba(31,58,147,.18);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.5rem,3.2vw,2.4rem);}
+  h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,1.7vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45em;
+    padding:.7em 1.4em;border-radius:999px;border:1px solid transparent;
+    background:var(--brand);color:#fff;font-size:.95rem;cursor:pointer;
+    transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+    font-family:inherit;
+  }
+  .btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow);}
+  .btn.ghost{background:transparent;border-color:var(--brand);color:var(--brand);}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand);}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;}
+  .logo .mark{
+    width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;
+  }
+  nav.links{display:flex;gap:.35rem;flex-wrap:wrap;}
+  nav.links a{
+    color:var(--ink-2);font-size:.92rem;padding:.45em .8em;border-radius:999px;
+    transition:background .2s,color .2s;
+  }
+  nav.links a:hover{background:var(--brand-soft);color:var(--brand);}
+  .nav-tools{display:flex;align-items:center;gap:.6rem;}
+  .search-box{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;}
+  .search-box input{
+    border:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;color:var(--ink);
+  }
+  .search-box input::placeholder{color:var(--muted);}
+  .search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35em .9em;cursor:pointer;font:inherit;font-size:.85rem;}
+  .search-box button:hover{background:var(--brand-2);}
+  .burger{
+    display:none;width:42px;height:42px;border:1px solid var(--line);background:var(--white);
+    border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  }
+  .burger span{display:block;width:18px;height:2px;background:var(--brand);border-radius:2px;transition:.25s;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(45,91,214,.35),transparent 60%),
+      linear-gradient(140deg,#132455 0%,#1f3a93 55%,#2d5bd6 100%);
+    color:#fff;
+  }
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;padding:4rem 0 4.6rem;}
+  .hero h1{color:#fff;margin-bottom:.5em;}
+  .hero .kicker{
+    display:inline-flex;align-items:center;gap:.5em;font-size:.82rem;letter-spacing:1px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.35em 1em;border-radius:999px;margin-bottom:1.1rem;color:#e7edff;
+  }
+  .hero p.lead{color:#dbe4ff;font-size:1.02rem;max-width:34em;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .hero .btn.ghost{border-color:rgba(255,255,255,.7);color:#fff;}
+  .hero .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+  .hero-media{
+    position:relative;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4);
+    border:1px solid rgba(255,255,255,.22);
+  }
+  .hero-media img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .play-badge{
+    position:absolute;inset:auto auto 14px 14px;
+    display:flex;align-items:center;gap:.55rem;background:rgba(10,18,40,.72);
+    color:#fff;padding:.5rem .9rem;border-radius:999px;font-size:.82rem;backdrop-filter:blur(6px);
+  }
+  .play-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(238,180,58,.7);animation:pulse 2s infinite;}
+  @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(238,180,58,0);}100%{box-shadow:0 0 0 0 rgba(238,180,58,0);}}
+
+  /* 数据条 */
+  .stats{background:var(--white);border-bottom:1px solid var(--line);}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;}
+  .stat{text-align:center;padding:.4rem .5rem;border-right:1px solid var(--line);}
+  .stat:last-child{border-right:0;}
+  .stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand);}
+  .stat span{font-size:.84rem;color:var(--muted);}
+
+  section.block{padding:3.4rem 0;}
+  .sec-head{max-width:760px;margin-bottom:1.9rem;}
+  .sec-head .tag{
+    display:inline-block;font-size:.78rem;letter-spacing:1.5px;color:var(--brand);
+    background:var(--brand-soft);border-radius:999px;padding:.3em 1em;margin-bottom:.8rem;font-weight:700;
+  }
+  .sec-head p{color:var(--muted);}
+
+  /* 片库 */
+  .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+    border-radius:999px;padding:.45em 1.1em;font:inherit;font-size:.88rem;cursor:pointer;
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+  .card .thumb{position:relative;overflow:hidden;}
+  .card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s ease;}
+  .card:hover .thumb img{transform:scale(1.05);}
+  .card .dur{
+    position:absolute;right:10px;bottom:10px;background:rgba(10,18,40,.78);color:#fff;
+    font-size:.75rem;padding:.15em .6em;border-radius:6px;
+  }
+  .card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+  .card .cat{font-size:.76rem;color:var(--brand);font-weight:700;letter-spacing:.5px;}
+  .card h3{margin:0;font-size:1.05rem;}
+  .card p{font-size:.88rem;color:var(--muted);margin:0;flex:1;}
+  .card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;}
+  .like-btn{
+    border:0;background:transparent;color:var(--muted);cursor:pointer;font:inherit;font-size:.82rem;
+    display:inline-flex;align-items:center;gap:.3em;border-radius:8px;padding:.2em .5em;transition:.2s;
+  }
+  .like-btn:hover{background:var(--brand-soft);color:var(--brand);}
+  .like-btn.on{color:#d2452f;font-weight:700;}
+  .no-result{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:var(--white);border-radius:var(--radius);border:1px dashed var(--line);}
+
+  /* 关于 */
+  .about{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+  .about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+  .about ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem;}
+  .about li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.95rem;}
+  .about li::before{
+    content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:3px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+  }
+
+  /* 技术/体验三列 */
+  .why{background:var(--bg);}
+  .cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .feat{
+    background:var(--white);border-radius:var(--radius);padding:1.6rem 1.4rem;
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    transition:transform .25s ease,border-color .25s ease;
+  }
+  .feat:hover{transform:translateY(-4px);border-color:#b9c9f3;}
+  .feat .ico{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:1.1rem;margin-bottom:.9rem;
+  }
+  .feat h3{margin-bottom:.35em;}
+  .feat p{font-size:.9rem;margin:0;}
+
+  /* 专题资讯 */
+  .news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;}
+  .feature-news{
+    background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);display:flex;flex-direction:column;
+  }
+  .feature-news img{aspect-ratio:16/9;object-fit:cover;}
+  .feature-news .inner{padding:1.3rem 1.4rem 1.5rem;}
+  .news-list{display:grid;gap:.85rem;align-content:start;}
+  .news-item{
+    background:var(--white);border:1px solid var(--line);border-radius:12px;
+    padding:.95rem 1.1rem;transition:.2s;cursor:pointer;
+  }
+  .news-item:hover{border-color:var(--brand-2);background:#fbfcff;}
+  .news-item b{display:block;font-size:.97rem;color:var(--ink);margin-bottom:.2em;}
+  .news-item span{font-size:.8rem;color:var(--muted);}
+
+  /* FAQ */
+  .faq{background:var(--white);border-top:1px solid var(--line);}
+  .faq-list{display:grid;gap:.8rem;max-width:900px;}
+  .faq-item{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);}
+  .faq-q{
+    width:100%;text-align:left;border:0;background:transparent;cursor:pointer;font:inherit;
+    font-weight:700;color:var(--ink);padding:1rem 3rem 1rem 1.2rem;position:relative;
+  }
+  .faq-q::after{
+    content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+    font-size:1.3rem;color:var(--brand);transition:transform .25s ease;
+  }
+  .faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.92rem;color:var(--ink-2);}
+
+  /* 投稿 / CTA */
+  .cta{background:linear-gradient(135deg,#1b2f74,#2d5bd6);color:#fff;text-align:center;}
+  .cta h2{color:#fff;}
+  .cta p{color:#dbe4ff;max-width:44em;margin:0 auto 1.5rem;}
+  .cta .btn{background:#fff;color:var(--brand);}
+  .cta .btn:hover{background:var(--accent);color:#3a2a00;}
+
+  /* 页脚 */
+  footer.site{background:#101a34;color:#b8c3dc;padding:3rem 0 1.6rem;font-size:.9rem;}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  footer a{color:#b8c3dc;}
+  footer a:hover{color:#fff;}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8b98b8;font-size:.82rem;
+  }
+  .copy-link{border:1px solid rgba(255,255,255,.3);background:transparent;color:#dfe6f7;border-radius:999px;padding:.35em .9em;cursor:pointer;font:inherit;font-size:.82rem;transition:.2s;}
+  .copy-link:hover{background:rgba(255,255,255,.12);}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:#101a34;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-lg);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 回到顶部 */
+  #top-btn{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  }
+  #top-btn.show{opacity:1;pointer-events:auto;}
+  #top-btn:hover{background:var(--brand-2);}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(12,20,40,.55);display:none;place-items:center;
+    z-index:300;padding:1rem;backdrop-filter:blur(3px);
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:var(--white);border-radius:16px;max-width:520px;width:100%;padding:1.6rem 1.7rem;
+    box-shadow:var(--shadow-lg);animation:pop .25s ease;
+    max-height:88vh;overflow:auto;
+  }
+  @keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0;}to{transform:none;opacity:1;}}
+  .modal h3{margin-bottom:.5rem;}
+  .modal label{display:block;font-size:.86rem;font-weight:700;margin:.9rem 0 .3rem;color:var(--ink);}
+  .modal input,.modal textarea{
+    width:100%;font:inherit;font-size:.92rem;padding:.6em .8em;border:1px solid var(--line);
+    border-radius:10px;color:var(--ink);background:var(--bg);
+  }
+  .modal textarea{min-height:92px;resize:vertical;}
+  .modal .row{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem;}
+
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+    .grid-cards{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));}
+    .about-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .cols3{grid-template-columns:1fr 1fr;}
+    .news-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    nav.links{
+      display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);
+      flex-direction:column;padding:.6rem 1rem 1rem;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);gap:.15rem;
+    }
+    nav.links.open{display:flex;}
+    nav.links a{padding:.7em .8em;}
+    .burger{display:flex;}
+    .search-box input{width:6.5rem;}
+    .stats .wrap{grid-template-columns:1fr 1fr;gap:.6rem;}
+    .stat:nth-child(2){border-right:0;}
+    .cols3{grid-template-columns:1fr;}
+    section.block{padding:2.5rem 0;}
+    .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+    .foot-bottom{justify-content:center;text-align:center;}
+  }
+  @media (max-width:480px){
+    .search-box input{width:5rem;}
+    .hero-actions .btn{flex:1;justify-content:center;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="澜视传媒首页">
+      <span class="mark" aria-hidden="true">澜视</span>
+      澜视传媒
+    </a>
+    <nav class="links" id="main-nav" aria-label="主导航">
+      <a href="#library">精选片库</a>
+      <a href="#about">关于平台</a>
+      <a href="#experience">观看体验</a>
+      <a href="#news">影像资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box" role="search">
+        <input type="search" id="search-input" placeholder="搜索片名或类型" aria-label="搜索片库">
+        <button type="button" id="search-btn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="kicker">传媒在线播放视频 · 高清流畅 · 多端同步</span>
+        <h1>传媒在线播放视频</h1>
+        <p class="lead">澜视传媒以传媒在线播放视频为核心，汇集纪录片、影像专题与深度资讯，为用户提供稳定清晰、打开即看的在线播放体验。无需繁琐步骤，经典影像与最新专题随时可看。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">立即进入片库</a>
+          <a class="btn ghost" href="#experience">了解播放体验</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="澜视传媒在线播放视频的高清片库界面，呈现影院氛围与影像内容" width="1200" height="750" loading="eager">
+        <span class="play-badge"><span class="dot" aria-hidden="true"></span>正在播放 · 影像专题《城市之光》</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="wrap">
+      <div class="stat"><b>8600+</b><span>在线可播片目</span></div>
+      <div class="stat"><b>4K</b><span>超清播放画质</span></div>
+      <div class="stat"><b>99.6%</b><span>播放稳定率</span></div>
+      <div class="stat"><b>320万</b><span>月度观看人次</span></div>
+    </div>
+  </div>
+
+  <section class="block" id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">精选片库</span>
+        <h2>传媒在线播放视频精选片库</h2>
+        <p>按类型筛选你感兴趣的影像内容，点击标签即可实时过滤。每一部作品都经过画质与音轨校验，支持传媒在线播放视频高清观看与断点续播。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="片库类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="纪录片">纪录片</button>
+        <button class="chip" data-filter="资讯">资讯</button>
+        <button class="chip" data-filter="人物">人物</button>
+        <button class="chip" data-filter="城市影像">城市影像</button>
+        <button class="chip" data-filter="文化">文化</button>
+      </div>
+      <div class="grid-cards" id="cards">
+        <article class="card" data-cat="纪录片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=65" alt="纪录片《山河纪行》剧照：云雾中的山脊风光" loading="lazy" width="800" height="450"><span class="dur">48:12</span></div>
+          <div class="body">
+            <span class="cat">纪录片</span>
+            <h3>山河纪行</h3>
+            <p>以四季为轴记录自然与人的关系，适合在周末安静观看的传媒在线播放视频之作。</p>
+            <div class="meta"><span>2026 · 4K</span><button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">1268</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="资讯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=65" alt="资讯栏目《今日现场》演播室与新闻画面" loading="lazy" width="800" height="450"><span class="dur">26:40</span></div>
+          <div class="body">
+            <span class="cat">资讯</span>
+            <h3>今日现场</h3>
+            <p>每日更新的现场资讯汇编，以清晰结构呈现重要事件脉络与背景信息。</p>
+            <div class="meta"><span>每日更新</span><button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">894</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=65" alt="人物访谈《面孔》嘉宾面对镜头讲述经历的肖像" loading="lazy" width="800" height="450"><span class="dur">35:08</span></div>
+          <div class="body">
+            <span class="cat">人物</span>
+            <h3>面孔</h3>
+            <p>深入纪录普通人物的选择与坚持，用长镜头保留真实情绪与表达。</p>
+            <div class="meta"><span>共 12 集</span><button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">1523</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="城市影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=65" alt="城市影像《夜色航线》中的城市夜景与街道车流" loading="lazy" width="800" height="450"><span class="dur">22:36</span></div>
+          <div class="body">
+            <span class="cat">城市影像</span>
+            <h3>夜色航线</h3>
+            <p>用镜头丈量城市夜色的温度，记录街区、地铁与天桥上的生活切片。</p>
+            <div class="meta"><span>2026 · 高清</span><button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">736</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="文化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=65" alt="文化专题《手艺档案》中手艺人工作台与工具特写" loading="lazy" width="800" height="450"><span class="dur">41:20</span></div>
+          <div class="body">
+            <span class="cat">文化</span>
+            <h3>手艺档案</h3>
+            <p>走访仍在坚持传统工艺的手艺人，记录器物背后的时间与耐心。</p>
+            <div class="meta"><span>共 8 集</span><button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">1102</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="资讯">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=65" alt="资讯访谈《深度对话》录制现场的摄像机与受访者" loading="lazy" width="800" height="450"><span class="dur">30:55</span></div>
+          <div class="body">
+            <span class="cat">资讯</span>
+            <h3>深度对话</h3>
+            <p>围绕公共议题展开的长访谈，补充数据背景，帮助观众建立完整认知。</p>
+            <div class="meta"><span>每周三更新</span><button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">668</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="纪录片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=65" alt="自然纪录片《海岸线》中浪花拍打礁石的海岸画面" loading="lazy" width="800" height="450"><span class="dur">52:04</span></div>
+          <div class="body">
+            <span class="cat">纪录片</span>
+            <h3>海岸线</h3>
+            <p>沿着海岸线行走，记录潮汐、渔村与港口共同构成的日常节律。</p>
+            <div class="meta"><span>2026 · 4K</span><button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">981</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=65" alt="人物群像《同行者》中团队协作讨论的现场场景" loading="lazy" width="800" height="450"><span class="dur">28:17</span></div>
+          <div class="body">
+            <span class="cat">人物</span>
+            <h3>同行者</h3>
+            <p>聚焦长期协作的创作团队，呈现他们在选题与拍摄中的真实讨论。</p>
+            <div class="meta"><span>共 6 集</span><button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">540</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="tag" style="display:inline-block;font-size:.78rem;letter-spacing:1.5px;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:.3em 1em;margin-bottom:.8rem;font-weight:700;">关于平台</span>
+        <h2>专注影像内容的传媒在线播放视频平台</h2>
+        <p>澜视传媒成立于 2016 年，是一支由编导、摄影师与工程团队组成的影像内容机构。我们希望把值得反复观看的内容，用更少的等待呈现在观众面前。平台围绕传媒在线播放视频这一核心场景，建立了从内容遴选、画质校验到播放调度的完整流程。</p>
+        <p>在内容层面，我们坚持选题自主、拍摄真实，纪录片与城市影像占片库的重要比例；在技术层面，自适应码率与预加载策略让不同网络环境下的传媒在线播放视频都能保持稳定。观众可以在手机上开始观看，回到家中再通过大屏继续。</p>
+        <ul>
+          <li>内容团队独立完成拍摄与后期，影像来源清晰可追溯</li>
+          <li>多档画质自动切换，弱网环境下自动降码保流畅</li>
+          <li>支持跨设备进度同步，播放记录跟随账号保留</li>
+          <li>专题栏目定期更新，保持片库内容持续成长</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=65" alt="澜视传媒影像制作团队在后期机房进行传媒视频剪辑与调色" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section class="block why" id="experience">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观看体验</span>
+        <h2>让传媒在线播放视频更顺滑的细节</h2>
+        <p>从首帧加载到进度同步，每一个环节都影响观看感受。我们把这些细节拆开优化，让在线播放这件事更自然。</p>
+      </div>
+      <div class="cols3">
+        <div class="feat">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>首帧快速加载</h3>
+          <p>通过就近调度与预加载策略，缩短从点击到画面的等待时间，进入传媒在线播放视频页面后即可看到首帧内容，减少空白与等待。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">🎚</div>
+          <h3>自适应画质切换</h3>
+          <p>网络波动时自动调整清晰度，避免频繁缓冲；网络恢复后平滑回到更高画质，让传媒在线播放视频过程保持连贯。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端同步与续播</h3>
+          <p>手机、平板与电视端共享播放记录，传媒在线播放视频的进度随账号自动同步，换设备继续看不必重新寻找位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">影像资讯</span>
+        <h2>传媒在线播放视频专题与最新动态</h2>
+        <p>片库之外，我们也记录内容背后的故事：选题讨论、拍摄手记与栏目更新计划。</p>
+      </div>
+      <div class="news-grid">
+        <article class="feature-news">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=65" alt="影像创作者在户外架设摄像机拍摄专题素材" loading="lazy" width="1000" height="563">
+          <div class="inner">
+            <span class="cat" style="font-size:.78rem;color:var(--brand);font-weight:700;">专题预告</span>
+            <h3>《城市之光》第二季上线：把镜头交给夜晚</h3>
+            <p>新一季延续城市影像的观察视角，记录夜市、末班地铁与清晨的早餐摊。制作团队采用轻量化设备完成大部分拍摄，让画面更贴近真实生活节奏。该专题将在传媒在线播放视频片库中持续更新，支持按集订阅提醒。</p>
+          </div>
+        </article>
+        <div class="news-list">
+          <div class="news-item" tabindex="0">
+            <b>拍摄手记：海岸线的三次等待</b>
+            <span>纪录 · 2026 年 11 月</span>
+          </div>
+          <div class="news-item" tabindex="0">
+            <b>栏目调整：《今日现场》新增背景解读环节</b>
+            <span>资讯 · 2026 年 10 月</span>
+          </div>
+          <div class="news-item" tabindex="0">
+            <b>片库扩容：新增 300 余部影像作品</b>
+            <span>平台 · 2026 年 10 月</span>
+          </div>
+          <div class="news-item" tabindex="0">
+            <b>播放升级：弱网环境缓冲时间进一步缩短</b>
+            <span>技术 · 2026 年 9 月</span>
+          </div>
+          <div class="news-item" tabindex="0">
+            <b>人物栏目《面孔》完成第六季录制</b>
+            <span>人物 · 2026 年 9 月</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>关于传媒在线播放视频的常见疑问</h2>
+        <p>点击问题展开答案，若仍有疑问可通过页脚反馈入口联系我们。</p>
+      </div>
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看传媒在线播放视频需要注册账号吗？</button>
+          <div class="faq-a"><p>大部分片库内容可直接观看，无需注册。注册账号后可以保存播放记录、收藏片目，并在不同设备间同步观看进度，体验更完整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放过程中卡顿应该如何解决？</button>
+          <div class="faq-a"><p>平台会根据网络情况自动切换画质。若仍然卡顿，可以手动选择较低清晰度，或检查当前网络是否被其他应用大量占用。播放页面也提供线路切换入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库内容多久更新一次？</button>
+          <div class="faq-a"><p>资讯类栏目每日更新，专题与纪录片按制作周期上线，通常每月集中更新一批。首页与片库页会标注最新上架时间，便于快速发现新内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在电视上观看传媒在线播放视频吗？</button>
+          <div class="faq-a"><p>支持。通过电视浏览器或投屏功能均可观看，登录同一账号后播放记录会同步。大屏环境建议选择高清及以上画质，以获得更好的观看效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向平台推荐选题或投稿？</button>
+          <div class="faq-a"><p>可通过页面底部“投稿入口”提交选题简介与联系方式，内容团队会在收到后进行评估。适合的选题会进入拍摄排期，并与投稿人进一步沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block cta" id="join">
+    <div class="wrap">
+      <h2>把你的影像想法交给澜视传媒</h2>
+      <p>我们长期寻找有观察力的影像创作者与选题。无论你是摄影师、剪辑师，还是只有一份完整的故事提纲，都欢迎通过投稿入口与我们聊聊。</p>
+      <button class="btn" type="button" id="open-submit">打开投稿入口</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>澜视传媒</h3>
+        <p style="color:#b8c3dc;margin-bottom:.6rem;">以真实影像连接观众，专注传媒在线播放视频的内容与服务。</p>
+        <p style="color:#8b98b8;font-size:.85rem;margin:0;">联系邮箱：hello@lanshi-media.example</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#about">关于平台</a></li>
+          <li><a href="#experience">观看体验</a></li>
+          <li><a href="#news">影像资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#library">纪录片专区</a></li>
+          <li><a href="#library">城市影像</a></li>
+          <li><a href="#library">人物访谈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#join">选题推荐</a></li>
+          <li><a href="#about">团队介绍</a></li>
+        </ul>
+        <button class="copy-link" type="button" id="copy-link" style="margin-top:.8rem;">复制本站链接</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 澜视传媒 · 传媒在线播放视频内容平台</span>
+      <span>内容为影像专题展示，播放体验持续优化中</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal-mask" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <h3 id="modal-title">投稿入口</h3>
+    <p style="font-size:.9rem;color:var(--muted);">填写选题简介，我们会尽快与你联系。</p>
+    <form id="submit-form">
+      <label for="f-name">称呼</label>
+      <input id="f-name" name="name" type="text" placeholder="如何称呼你" required>
+      <label for="f-contact">联系方式</label>
+      <input id="f-contact" name="contact" type="text" placeholder="邮箱或手机号" required>
+      <label for="f-idea">选题简介</label>
+      <textarea id="f-idea" name="idea" placeholder="简单描述你的影像选题与拍摄计划" required></textarea>
+      <div class="row">
+        <button class="btn ghost" type="button" id="modal-close">取消</button>
+        <button class="btn" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $ = function(s, c){ return (c||document).querySelector(s); };
+  var $$ = function(s, c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+
+  /* Toast */
+  var toastEl = $('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = $('#burger'), nav = $('#main-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  $$('#main-nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = $$('#filters .chip'), cards = $$('#cards .card'), cardsWrap = $('#cards');
+  var noResult = document.createElement('div');
+  noResult.className = 'no-result';
+  noResult.textContent = '没有找到匹配的影像内容，换个关键词或标签试试。';
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var ok = cat === 'all' || card.getAttribute('data-cat') === cat;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){ if(!noResult.parentNode) cardsWrap.appendChild(noResult); }
+    else if(noResult.parentNode){ noResult.parentNode.removeChild(noResult); }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索：真实前端过滤 */
+  var searchInput = $('#search-input'), searchBtn = $('#search-btn');
+  function doSearch(){
+    var kw = searchInput.value.trim();
+    if(!kw){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chips[0].classList.add('active');
+      applyFilter('all');
+      toast('已显示全部片库内容');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent + ' ' + (card.querySelector('img') ? card.querySelector('img').alt : '');
+      var ok = text.indexOf(kw) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    if(shown === 0){ if(!noResult.parentNode) cardsWrap.appendChild(noResult); toast('未找到与“'+kw+'”相关的内容'); }
+    else { if(noResult.parentNode) noResult.parentNode.removeChild(noResult); toast('找到 '+shown+' 部与“'+kw+'”相关的影像'); }
+    var lib = document.getElementById('library');
+    if(lib) lib.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* 点赞数字变化 */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var num = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? num + 1 : num - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.textContent = on ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* FAQ 折叠 */
+  $$('#faq-list .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q'), a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask = $('#modal-mask');
+  function openModal(){ mask.classList.add('show'); var f = $('#f-name'); if(f) setTimeout(function(){ f.focus(); }, 60); }
+  function closeModal(){ mask.classList.remove('show'); }
+  $('#open-submit').addEventListener('click', openModal);
+  $('#modal-close').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  $('#submit-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    e.target.reset();
+    toast('投稿已收到，感谢你的分享');
+  });
+
+  /* 复制链接 */
+  $('#copy-link').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('本站链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 资讯项点击提示 */
+  $$('.news-item').forEach(function(item){
+    item.addEventListener('click', function(){
+      toast('资讯详情正在整理，可先浏览片库内容');
+    });
+    item.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); item.click(); }
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = $('#top-btn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
